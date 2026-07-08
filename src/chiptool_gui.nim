@@ -32,4 +32,5 @@ proc main() =
   w.destroyWindow()
   glfwTerminate()
 
-main()
+when isMainModule:
+    main()
